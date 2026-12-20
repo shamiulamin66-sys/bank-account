@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo MFS Function</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <main class="flex justify-center mt-10">
+        <div class="mockup-phone">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white grid place-content-center bg-neutral-500 p-4">
+                <div class="card rounded-box grid grow place-items-center font-bold">Amount Balance</div>
+                <div id="account-balance" class="card rounded-box grid grow place-items-center text-xl font-extrabold">4500</div>
+                
+                <!-- Toggle Buttons -->
+                <div class="gap-2 my-4 w-full grid-colms-2 ">
+                    <button id="show-add-money-btn" class="btn btn-soft">Add Money</button>
+                    <button id="show-cash-out-btn" class="btn btn-soft">Cash Out</button>
+                     <button id="transaction-container-btn" class="btn btn-soft ">Transaction amount</button>
+
+                </div>
+
+                <!-- Add Money Form Start -->
+                <div id="add-money-form" class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body bg-black rounded-box">
+                        <fieldset class="fieldset">
+                            <label class="label">Amount</label>
+                            <input type="text" class="input text-black bg-white" id="input-add-money" placeholder="Amount" />
+                            <label class="label">Pin Number</label>
+                            <input type="password" class="input text-black bg-white" id="input-pin-number" placeholder="Pin Number" />
+                            <button id="btn-add-money" class="btn btn-soft bg-amber-200 mt-1.5 text-black">Add Money</button>
+                        </fieldset>
+                    </div>
+                </div>
+                <!-- Add Money Form End -->
+
+                <!-- Cash Out Form Start -->
+                <div id="cash-out-form" class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl hidden">
+                    <div class="card-body bg-black rounded-box">
+                        <fieldset class="fieldset">
+                            <label class="label">Amount</label>
+                            <input type="text" class="input text-black bg-white" id="input-cash-out" placeholder="Amount" />
+                            <label class="label">Pin Number</label>
+                            <input type="password" class="input text-black bg-white" id="input-cash-out-pin" placeholder="Pin Number" />
+                            <button id="btn-cash-out" class="btn btn-soft bg-amber-200 mt-1.5 text-black">Cash Out Amount</button>
+                        </fieldset>
+                    </div>
+                </div>
+                 <!-- Cash Out Form End -->
+                 <div id="transaction-form" class="mt-3 my-3.5">
+                    <div>
+                    <h3>Your transaction history</h3>
+                    </div>
+                 </div>
+            </div>
+        </div>
+     
+    </main>
+
+    <script src="utilities.js"></script>
+    <script src="addMoney.js"></script>
+    <script src="cash-out.js"></script>
+    <script src="features.js"></script>
+</body> 
+</html>
